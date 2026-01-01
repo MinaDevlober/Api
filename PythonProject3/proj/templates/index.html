@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
+<head>
+    <meta charset="UTF-8">
+
+
+    <title>For</title>
+</head>
+<body>
+<h3>Home</h3>
+
+{% for lesson in lessons %}
+    <h3>{{ lesson.name }}</h3>
+    <p>Level: {{ lesson.Level }}</p>
+    <p>Years: {{ lesson.years }}</p>
+{% endfor %}
+
+</body>
+</html>
